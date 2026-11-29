@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e8">
+  <title>PIXELFORGE — Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="home" aria-label="Pixelforge home">
+        <span class="brand-mark">✳</span><span>pixel<span class="brand-heavy">forge</span></span>
+      </a>
+      <div class="workspace-label">YOUR WORKSPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span>◫</span> Overview</button>
+        <button class="nav-item" data-view="color"><span>◉</span> Color lab <i class="nav-dot"></i></button>
+        <button class="nav-item" data-view="type"><span>𝑇</span> Type studio</button>
+        <button class="nav-item" data-view="mood"><span>▧</span> Moodboards</button>
+        <button class="nav-item" data-view="brief"><span>✎</span> Brief maker</button>
+        <button class="nav-item" data-view="canvas"><span>▣</span> Social canvas</button>
+        <button class="nav-item" data-view="mockup"><span>◇</span> Mockup room</button>
+        <button class="nav-item" data-view="vault"><span>▤</span> Asset vault</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-note">
+          <span class="note-star">✳</span>
+          <strong>Make something<br>unexpected.</strong>
+          <small>Your next idea is one click away.</small>
+        </div>
+        <div class="profile-row">
+          <div class="avatar">P</div><div><strong>Creative desk</strong><small>Local workspace</small></div>
+          <span class="online-dot"></span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Open navigation">☰</button>
+        <div class="crumb"><span>Workspace</span><b>/</b><strong id="pageCrumb">Overview</strong></div>
+        <div class="top-actions">
+          <span class="local-status"><i></i> Saved locally</span>
+          <button class="icon-button" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">☼</button>
+          <button class="top-create" data-view="canvas">＋ New design</button>
+        </div>
+      </header>
+
+      <section class="view active" id="view-home">
+        <div class="hero-block">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> THE CREATIVE PLAYGROUND</div>
+            <h1>Ideas look<br>better <em>in progress.</em><span class="hero-spark">✳</span></h1>
+            <p>Your all-in-one space to experiment, make, collect and bring your next big idea to life.</p>
+            <button class="dark-button" data-view="canvas">Start creating <span>↗</span></button>
+          </div>
+          <div class="hero-art" aria-label="Abstract colorful creative artwork">
+            <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+            <div class="art-sun"></div><div class="art-petal petal-one"></div><div class="art-petal petal-two"></div>
+            <div class="art-block"></div><div class="art-caption">PLAY / EXPLORE / REPEAT</div>
+            <span class="art-plus plus-one">✳</span><span class="art-plus plus-two">✳</span>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><div class="eyebrow">YOUR CREATIVE TOOLKIT</div><h2>Pick a playground</h2></div>
+          <span class="tiny-count">08 TOOLS · ALWAYS OPEN</span>
+        </div>
+        <div class="tool-grid">
+          <button class="tool-card tool-coral" data-view="color"><span class="tool-icon">◉</span><span class="tool-number">01 / COLOR</span><strong>Color lab</strong><small>Find your next favorite palette.</small><span class="tool-arrow">↗</span><div class="color-bubbles"><i></i><i></i><i></i><i></i></div></button>
+          <button class="tool-card tool-lilac" data-view="type"><span class="tool-icon">Aa</span><span class="tool-number">02 / TYPE</span><strong>Type studio</strong><small>Make every letter count.</small><span class="tool-arrow">↗</span><div class="type-art">Ag</div></button>
+          <button class="tool-card tool-yellow" data-view="mood"><span class="tool-icon">▧</span><span class="tool-number">03 / INSPO</span><strong>Moodboards</strong><small>Collect the feeling, not just images.</small><span class="tool-arrow">↗</span><div class="mini-board"><i></i><i></i><i></i></div></button>
+          <button class="tool-card tool-blue" data-view="brief"><span class="tool-icon">✎</span><span class="tool-number">04 / STRATEGY</span><strong>Brief maker</strong><small>Turn a blank page into a plan.</small><span class="tool-arrow">↗</span><div class="brief-lines"><i></i><i></i><i></i></div></button>
+          <button class="tool-card tool-green" data-view="canvas"><span class="tool-icon">▣</span><span class="tool-number">05 / CREATE</span><strong>Social canvas</strong><small>Design posts, stories and covers.</small><span class="tool-arrow">↗</span><div class="mini-poster">MAKE<br>WAVES.</div></button>
+          <button class="tool-card tool-pink" data-view="mockup"><span class="tool-icon">◇</span><span class="tool-number">06 / PRESENT</span><strong>Mockup room</strong><small>Give your work a real-world stage.</small><span class="tool-arrow">↗</span><div class="mockup-shape"></div></button>
+          <button class="tool-card tool-orange" data-view="vault"><span class="tool-icon">▤</span><span class="tool-number">07 / COLLECT</span><strong>Asset vault</strong><small>Your good ideas, all in one place.</small><span class="tool-arrow">↗</span><div class="vault-stack"><i></i><i></i><i></i></div></button>
+          <div class="tool-card tool-outline-card"><span class="tool-icon">✳</span><span class="tool-number">08 / YOUR SPACE</span><strong>Make it yours.</strong><small>Everything saves right here in your browser.</small><span class="outline-stamp">LOCAL<br>FIRST</span></div>
+        </div>
+        <div class="bottom-strip"><div><span class="strip-icon">✳</span><strong>Good design starts with play.</strong><span>There are no wrong turns here.</span></div><button data-view="brief">Get a creative brief ↗</button></div>
+      </section>
+
+      <section class="view" id="view-color">
+        <div class="page-intro"><div class="eyebrow">01 / COLOR EXPLORATION</div><h1>Color <em>lab.</em></h1><p>Build a palette, remix a color story, or pull colors straight from an image.</p></div>
+        <div class="panel color-panel">
+          <div class="panel-top"><div><span class="panel-kicker">PALETTE GENERATOR</span><h2>Your next color story</h2></div><button class="dark-button small" id="generatePalette">↻ Generate palette</button></div>
+          <div class="palette-swatches" id="paletteSwatches"></div>
+          <div class="palette-controls"><label>Palette mood<select id="paletteMood"><option value="random">Surprise me</option><option value="warm">Warm & sunny</option><option value="cool">Cool & calm</option><option value="earth">Earthy</option><option value="pop">Pop & punchy</option><option value="pastel">Soft pastel</option><option value="mono">Monochrome</option></select></label><label>Palette name<input id="paletteName" value="A little daydream" maxlength="36"></label><button class="outline-button" id="savePalette">＋ Save palette</button></div>
+          <p class="micro-hint">Click any swatch to copy its HEX code. <span id="copyFeedback"></span></p>
+        </div>
+        <div class="two-col">
+          <div class="panel">
+            <span class="panel-kicker">COLOR PLAYGROUND</span><h2>Mix your own</h2>
+            <div class="color-picker-row"><input type="color" id="customColor" value="#f06b54"><div><strong id="customHex">#F06B54</strong><small>Choose a color to inspect it.</small></div><button class="outline-button" id="addCustomColor">Add to palette</button></div>
+            <div class="color-preview" id="customPreview"></div>
+          </div>
+          <div class="panel">
+            <span class="panel-kicker">IMAGE COLOR EXTRACTOR</span><h2>Steal a color story</h2>
+            <label class="upload-zone" for="colorImage"><span>＋</span><strong>Drop an image or browse</strong><small>JPG, PNG, WEBP · processed in your browser</small><input type="file" id="colorImage" accept="image/*"></label>
+            <div class="extracted-colors" id="extractedColors"><span class="muted">Your extracted colors will appear here.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="view" id="view-type">
+        <div class="page-intro"><div class="eyebrow">02 / TYPOGRAPHY EXPERIMENTS</div><h1>Type <em>studio.</em></h1><p>Try a headline, tune the details, and see how type changes the whole mood.</p></div>
+        <div class="panel type-panel">
+          <div class="panel-top"><div><span class="panel-kicker">LIVE TYPE SPECIMEN</span><h2>Make words do the work.</h2></div><button class="outline-button" id="resetType">Reset specimen</button></div>
+          <textarea id="typeText" class="type-input" maxlength="100">Good things take shape.</textarea>
+          <div class="type-preview" id="typePreview">Good things take shape.</div>
+          <div class="type-controls">
+            <label>Typeface<select id="typeFont"><option value="Space Grotesk">Space Grotesk</option><option value="DM Sans">DM Sans</option><option value="Georgia">Georgia</option><option value="Arial">Arial</option><option value="Courier New">Courier New</option><option value="Impact">Impact</option></select></label>
+            <label>Weight<select id="typeWeight"><option value="400">Regular</option><option value="500">Medium</option><option value="600">Semibold</option><option value="700" selected>Bold</option><option value="800">Extra bold</option></select></label>
+            <label>Size <output id="typeSizeOut">64px</output><input type="range" id="typeSize" min="20" max="112" value="64"></label>
+            <label>Letter spacing <output id="typeSpacingOut">-2px</output><input type="range" id="typeSpacing" min="-5" max="12" value="-2"></label>
+            <label>Text color<input type="color" id="typeColor" value="#25231f"></label>
+            <label>Canvas color<input type="color" id="typeBg" value="#f1dfc7"></label>
+          </div>
+          <div class="type-footer"><span class="micro-hint">Tip: try a short phrase, then switch between serif and sans.</span><button class="dark-button small" id="saveType">Save specimen ↗</button></div>
+        </div>
+        <div class="panel font-pair-panel"><span class="panel-kicker">PAIRING STARTERS</span><h2>Two fonts, one feeling.</h2><div class="font-pairings">
+          <button data-heading="Space Grotesk" data-body="DM Sans"><strong>Space Grotesk</strong><span>with DM Sans</span><small>Modern / confident</small></button>
+          <button data-heading="Georgia" data-body="DM Sans"><strong class="serif">Georgia</strong><span>with DM Sans</span><small>Editorial / warm</small></button>
+          <button data-heading="Impact" data-body="Courier New"><strong class="impact">Impact</strong><span>with Courier New</span><small>Bold / unexpected</small></button>
+        </div></div>
+      </section>
+
+      <section class="view" id="view-mood">
+        <div class="page-intro"><div class="eyebrow">03 / VISUAL RESEARCH</div><h1>Moodboard <em>maker.</em></h1><p>Build a visual world from images, colors and little notes to yourself.</p></div>
+        <div class="mood-toolbar"><input id="boardTitle" value="A world of soft edges" maxlength="50" aria-label="Moodboard title"><div><label class="outline-button upload-button">＋ Add images<input type="file" id="moodImages" accept="image/*" multiple></label><button class="outline-button" id="addNote">＋ Add note</button><button class="dark-button small" id="saveBoard">Save board ↗</button></div></div>
+        <div class="moodboard" id="moodboard">
+          <div class="mood-tile mood-quote"><span>CREATIVE DIRECTION / 001</span><strong>Collect<br>the feeling.</strong><small>texture · light · shape · story</small></div>
+          <div class="mood-tile mood-color"><span>PALETTE STUDY</span><div><i></i><i></i><i></i><i></i></div><small>quiet tones, loud ideas</small></div>
+          <div class="mood-tile mood-photo photo-one"><span>IMAGE / 01</span><b>FORM<br>FOLLOWS<br>FEELING</b></div>
+          <div class="mood-tile mood-note" contenteditable="true"><span>NOTE TO SELF</span><p>Try unexpected shapes. Keep the edges imperfect. Let the empty space breathe.</p></div>
+          <div class="mood-tile mood-shape"><div class="shape-circle"></div><div class="shape-blob"></div><span>SHAPE STUDY</span></div>
+        </div>
+        <p class="micro-hint">Tip: drag tiles to rearrange them. Add your own images and notes.</p>
+      </section>
+
+      <section class="view" id="view-brief">
+        <div class="page-intro"><div class="eyebrow">04 / CREATIVE STRATEGY</div><h1>Brief <em>maker.</em></h1><p>Get past the blank page. Shape a clear creative direction in a few clicks.</p></div>
+        <div class="brief-layout">
+          <form class="panel brief-form" id="briefForm">
+            <span class="panel-kicker">LET'S SET THE SCENE</span><h2>What's the project?</h2>
+            <label>Project name<input id="briefName" placeholder="e.g. Sunday Objects" required></label>
+            <label>Project type<select id="briefType"><option>Brand identity</option><option>Poster design</option><option>Social media campaign</option><option>Packaging design</option><option>Editorial design</option><option>Website visual direction</option><option>Event identity</option></select></label>
+            <label>Who is it for?<input id="briefAudience" placeholder="e.g. Curious people aged 20–35"></label>
+            <label>What should it feel like?<input id="briefMood" placeholder="e.g. playful, tactile, optimistic"></label>
+            <label>What is the main goal?<textarea id="briefGoal" rows="3" placeholder="What should this design help achieve?"></textarea></label>
+            <label>Any must-haves?<textarea id="briefMust" rows="2" placeholder="Colors, words, formats, deliverables..."></textarea></label>
+            <button class="dark-button" type="submit">Build my creative brief ↗</button>
+          </form>
+          <div class="panel brief-output" id="briefOutput"><div class="empty-illustration">✳</div><span class="panel-kicker">YOUR CREATIVE NORTH STAR</span><h2>Your brief will live here.</h2><p>Fill in the project details and we'll turn them into a tidy, editable creative brief you can save or copy.</p></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-canvas">
+        <div class="page-intro"><div class="eyebrow">05 / QUICK DESIGN CANVAS</div><h1>Social <em>canvas.</em></h1><p>Create a quick graphic, edit the words and colors, then export a PNG.</p></div>
+        <div class="canvas-layout">
+          <div class="panel canvas-controls">
+            <span class="panel-kicker">DESIGN SETTINGS</span><h2>Set the scene</h2>
+            <label>Format<select id="canvasFormat"><option value="square">Instagram post · 1080 × 1080</option><option value="story">Story · 1080 × 1920</option><option value="landscape">Landscape · 1200 × 628</option><option value="poster">Poster · 1080 × 1350</option></select></label>
+            <label>Headline<input id="canvasHeadline" value="MAKE<br>WAVES." maxlength="45"></label>
+            <label>Subheading<input id="canvasSub" value="A little reminder to make a splash." maxlength="80"></label>
+            <label>Eyebrow<input id="canvasEyebrow" value="THE GOOD IDEA CLUB" maxlength="35"></label>
+            <label>Background<input type="color" id="canvasBg" value="#e9edce"></label>
+            <label>Accent<input type="color" id="canvasAccent" value="#f06b54"></label>
+            <label>Text color<input type="color" id="canvasText" value="#24241f"></label>
+            <label>Style<select id="canvasStyle"><option value="bold">Bold type</option><option value="minimal">Minimal</option><option value="playful">Playful shapes</option><option value="retro">Retro print</option></select></label>
+            <button class="dark-button" id="exportCanvas">Download PNG ↗</button>
+            <button class="outline-button" id="saveCanvas">Save design to vault</button>
+            <p class="micro-hint" id="canvasStatus">Changes update the preview instantly.</p>
+          </div>
+          <div class="canvas-stage"><div class="canvas-art" id="canvasArt"><div class="canvas-deco deco-a"></div><div class="canvas-deco deco-b"></div><div class="canvas-eyebrow" id="previewEyebrow">THE GOOD IDEA CLUB</div><div class="canvas-headline" id="previewHeadline">MAKE<br>WAVES.</div><div class="canvas-sub" id="previewSub">A little reminder to make a splash.</div><div class="canvas-foot">PIXELFORGE STUDIO <span>✳ 001</span></div></div><div class="stage-caption"><span>LIVE PREVIEW</span><span>YOUR ARTBOARD · DRAG NOTHING, CHANGE EVERYTHING</span></div></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-mockup">
+        <div class="page-intro"><div class="eyebrow">06 / PRESENTATION PLAYGROUND</div><h1>Mockup <em>room.</em></h1><p>Give a simple design a little context. Switch the scene and try your colors.</p></div>
+        <div class="mockup-layout">
+          <div class="panel mockup-controls"><span class="panel-kicker">PRESENTATION SETTINGS</span><h2>Set the stage</h2>
+            <label>Mockup type<select id="mockType"><option value="poster">Gallery poster</option><option value="card">Business card</option><option value="shirt">T-shirt graphic</option><option value="phone">Phone screen</option></select></label>
+            <label>Artwork text<input id="mockText" value="GOOD<br>THINGS." maxlength="35"></label>
+            <label>Background<input type="color" id="mockBg" value="#f0c9b8"></label><label>Ink<input type="color" id="mockInk" value="#26231f"></label>
+            <button class="outline-button" id="saveMockup">Save mockup to vault</button>
+          </div>
+          <div class="mockup-stage"><div class="mockup-scene" id="mockScene"><div class="mock-object poster-object" id="mockObject"><div class="mock-art-text" id="mockArtText">GOOD<br>THINGS.</div><span>PIXELFORGE / 001</span></div><div class="scene-shadow"></div></div><div class="stage-caption"><span>MOCKUP PREVIEW</span><span>CONCEPT PRESENTATION</span></div></div>
+        </div>
+      </section>
+
+      <section class="view" id="view-vault">
+        <div class="page-intro"><div class="eyebrow">07 / YOUR CREATIVE LIBRARY</div><h1>Asset <em>vault.</em></h1><p>A home for your saved palettes, type specimens, briefs and designs.</p></div>
+        <div class="vault-toolbar"><div class="vault-filters" id="vaultFilters"><button class="filter active" data-filter="all">All assets</button><button class="filter" data-filter="palette">Palettes</button><button class="filter" data-filter="type">Type</button><button class="filter" data-filter="brief">Briefs</button><button class="filter" data-filter="design">Designs</button><button class="filter" data-filter="board">Boards</button><button class="filter" data-filter="mockup">Mockups</button></div><button class="outline-button" id="clearVault">Clear vault</button></div>
+        <div class="vault-grid" id="vaultGrid"></div>
+      </section>
+
+      <footer class="app-footer"><span>✳ PIXELFORGE</span><span>MADE FOR THE JOY OF MAKING.</span><span>YOUR WORK STAYS ON THIS DEVICE.</span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
